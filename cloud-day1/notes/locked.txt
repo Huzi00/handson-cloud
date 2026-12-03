@@ -1,0 +1,3 @@
+lets change who can edit the file
+chmod 000 no one
+chmod u + x user execute
